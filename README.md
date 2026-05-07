@@ -1,0 +1,1 @@
+in this repo there is **solution.ts** file where we have 7 problem solution with reuseable function and there two blog file that explain two concept of **typescript**
